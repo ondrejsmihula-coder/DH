@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DH Dalibor Harcula - Profesionálne stavebné práce</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#1a1a1a',
+                            gold: '#ce9f2b',
+                            light: '#f9f9f9'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+</head>
+<body class="bg-brand-light text-gray-800">
+
+    <!-- Header / Hero Section -->
+    <header class="relative bg-brand-dark text-white pt-24 pb-32 border-b-8 border-brand-gold bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2000&auto=format&fit=crop');">
+        <!-- Tmavý filter pre lepšiu čitateľnosť textu -->
+        <div class="absolute inset-0 bg-black opacity-75"></div>
+        
+        <div class="container relative z-10 mx-auto px-4 flex flex-col items-center text-center">
+            <div class="flex items-center gap-4 mb-4">
+                <i class="fa-solid fa-house text-4xl text-white"></i>
+                <div class="text-left">
+                    <h1 class="text-4xl md:text-5xl font-bold tracking-wider">
+                        <span class="text-white">DH</span> <span class="text-white font-normal">DALIBOR</span> <span class="text-brand-gold">HARCULA</span>
+                    </h1>
+                </div>
+            </div>
+            <h2 class="text-xl md:text-2xl font-light tracking-widest text-gray-300 uppercase mb-8">Profesionálne stavebné práce</h2>
+            
+            <p class="text-brand-gold italic text-xl mb-8">"Vaša predstava, naša práca, váš domov."</p>
+            
+            <div class="flex flex-col md:flex-row gap-6 mt-4">
+                <a href="tel:+421952432565" class="bg-brand-gold text-brand-dark font-bold py-3 px-8 rounded-full text-lg hover:bg-yellow-500 transition shadow-lg flex items-center gap-2">
+                    <i class="fa-solid fa-phone"></i> +421 952 432 565
+                </a>
+                <a href="#kontakt" class="bg-transparent border-2 border-brand-gold text-brand-gold font-bold py-3 px-8 rounded-full text-lg hover:bg-brand-gold hover:text-brand-dark transition shadow-lg">
+                    Kontaktujte nás
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="sluzby" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 uppercase border-b-2 border-brand-gold pb-2 inline-block mx-auto flex justify-center">Naše Služby</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4">
+                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0">
+                        <i class="fa-solid fa-trowel-bricks text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Murárske práce</h3>
+                        <p class="text-gray-600">Kompletné murárske práce pre vaše projekty s dôrazom na kvalitu.</p>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4">
+                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0">
+                        <i class="fa-solid fa-border-all text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Obklady a dlažby</h3>
+                        <p class="text-gray-600">Precízna pokládka obkladov a dlažieb v interiéroch aj exteriéroch.</p>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4">
+                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0">
+                        <i class="fa-solid fa-house-chimney-crack text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Rekonštrukcie domov a bytov</h3>
+                        <p class="text-gray-600">Od jadra až po finálne úpravy. Modernizácia vášho bývania na kľúč.</p>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4">
+                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0">
+                        <i class="fa-solid fa-layer-group text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Sadrokartóny</h3>
+                        <p class="text-gray-600">Znižovanie stropov, priečky a dizajnové prvky zo sadrokartónu.</p>
+                    </div>
+                </div>
+                <!-- Service 5 -->
+                <div class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4">
+                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0">
+                        <i class="fa-solid fa-temperature-arrow-up text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-2">Fasády a zatepľovanie</h3>
+                        <p class="text-gray-600">Zvýšenie energetickej efektívnosti a nový vzhľad pre vašu nehnuteľnosť.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Proposition -->
+    <section class="py-12 bg-brand-dark text-white">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+            <div class="p-4">
+                <i class="fa-solid fa-medal text-4xl text-brand-gold mb-4"></i>
+                <h4 class="font-bold text-lg uppercase mb-2">Kvalitná práca</h4>
+                <p class="text-gray-400 text-sm">Dôraz na detail</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-handshake text-4xl text-brand-gold mb-4"></i>
+                <h4 class="font-bold text-lg uppercase mb-2">Spoľahlivosť</h4>
+                <p class="text-gray-400 text-sm">Dodržiavame dohodu</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-euro-sign text-4xl text-brand-gold mb-4"></i>
+                <h4 class="font-bold text-lg uppercase mb-2">Férové ceny</h4>
+                <p class="text-gray-400 text-sm">Bez skrytých poplatkov</p>
+            </div>
+            <div class="p-4">
+                <i class="fa-solid fa-clipboard-check text-4xl text-brand-gold mb-4"></i>
+                <h4 class="font-bold text-lg uppercase mb-2">Bezplatná obhliadka</h4>
+                <p class="text-gray-400 text-sm">A cenová ponuka</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery / Work Presentation (Placeholders) -->
+    <section id="galeria" class="py-16 bg-brand-light">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 uppercase border-b-2 border-brand-gold pb-2 inline-block mx-auto flex justify-center">Prezentácia práce</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-gray-300 h-48 rounded shadow-md flex items-center justify-center overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=600&auto=format&fit=crop" alt="Stavba" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                </div>
+                <div class="bg-gray-300 h-48 rounded shadow-md flex items-center justify-center overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=600&auto=format&fit=crop" alt="Rekonštrukcia" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                </div>
+                <div class="bg-gray-300 h-48 rounded shadow-md flex items-center justify-center overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=600&auto=format&fit=crop" alt="Kúpeľňa" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                </div>
+                <div class="bg-gray-300 h-48 rounded shadow-md flex items-center justify-center overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop" alt="Interiér" class="w-full h-full object-cover hover:scale-110 transition duration-300">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="kontakt" class="bg-brand-dark text-white border-t-4 border-brand-gold">
+        <div class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-2xl font-bold text-brand-gold mb-6 uppercase">Kontakt</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-4">
+                            <i class="fa-solid fa-phone text-xl text-brand-gold w-6"></i>
+                            <a href="tel:+421952432565" class="hover:text-brand-gold transition text-lg">+421 952 432 565</a>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <i class="fa-solid fa-envelope text-xl text-brand-gold w-6"></i>
+                            <a href="mailto:dalibor.harcula@seznam.cz" class="hover:text-brand-gold transition text-lg">dalibor.harcula@seznam.cz</a>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <i class="fa-solid fa-location-dot text-xl text-brand-gold w-6 mt-1"></i>
+                            <span class="text-lg">Polná ulica 565/15<br>052 01 Spišské Tomášovce</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Region -->
+                <div>
+                    <h3 class="text-2xl font-bold text-brand-gold mb-6 uppercase">Pôsobíme v regióne</h3>
+                    <ul class="space-y-2 text-lg text-gray-300">
+                        <li><i class="fa-solid fa-check text-brand-gold mr-2"></i> Spišské Tomášovce</li>
+                        <li><i class="fa-solid fa-check text-brand-gold mr-2"></i> Levoča</li>
+                        <li><i class="fa-solid fa-check text-brand-gold mr-2"></i> Spišská Nová Ves</li>
+                        <li><i class="fa-solid fa-check text-brand-gold mr-2"></i> Poprad a okolie</li>
+                    </ul>
+                </div>
+
+                <!-- QR & Quick Comm -->
+                <div class="flex flex-col items-center justify-center bg-gray-800 p-6 rounded-lg">
+                    <p class="mb-4 text-center italic text-gray-300">Naskenujte ma a napíšte nám ešte dnes!</p>
+                    <div class="bg-white p-2 rounded-lg mb-4">
+                        <i class="fa-solid fa-qrcode text-6xl text-brand-dark"></i>
+                    </div>
+                    <a href="https://wa.me/421952432565" target="_blank" class="flex items-center gap-2 text-brand-gold font-bold hover:text-white transition">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i> Rýchla komunikácia aj cez WhatsApp
+                    </a>
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="bg-black py-4 text-center text-sm text-gray-500">
+            &copy; 2026 DH Dalibor Harcula - Profesionálne stavebné práce. Všetky práva vyhradené.
+        </div>
+    </footer>
+
+</body>
+</html>
