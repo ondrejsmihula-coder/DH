@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DH Dalibor Harcula - Profesionálne stavebné práce</title>
+    <title>DHstav - Profesionálne stavebné práce</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script>
@@ -37,7 +37,7 @@
                 <i class="fa-solid fa-house text-4xl text-white"></i>
                 <div class="text-left">
                     <h1 class="text-4xl md:text-5xl font-bold tracking-wider">
-                        <span class="text-white">DH</span> <span class="text-white font-normal">DALIBOR</span> <span class="text-brand-gold">HARCULA</span>
+                        <span class="text-white">DH</span><span class="text-brand-gold">stav</span>
                     </h1>
                 </div>
             </div>
@@ -60,55 +60,61 @@
     <section id="sluzby" class="py-16 bg-white">
         <div class="container mx-auto px-4">
             <h2 class="text-3xl font-bold text-center mb-12 uppercase border-b-2 border-brand-gold pb-2 inline-block mx-auto flex justify-center">Naše Služby</h2>
+            <p class="text-center text-gray-600 mb-10 -mt-6">Kliknite na službu pre zobrazenie detailov a ukážok z našej práce.</p>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Service 1 -->
-                <div class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4">
-                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0">
+                <div onclick="openModal('murarske')" class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4 cursor-pointer hover:shadow-xl hover:-translate-y-1 transition duration-300 group">
+                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0 group-hover:bg-brand-dark group-hover:text-brand-gold transition">
                         <i class="fa-solid fa-trowel-bricks text-xl"></i>
                     </div>
                     <div>
-                        <h3 class="font-bold text-lg mb-2">Murárske práce</h3>
-                        <p class="text-gray-600">Kompletné murárske práce pre vaše projekty s dôrazom na kvalitu.</p>
+                        <h3 class="font-bold text-lg mb-2 group-hover:text-brand-gold transition">Murárske práce</h3>
+                        <p class="text-gray-600 text-sm">Kompletné murárske práce pre vaše projekty s dôrazom na kvalitu.</p>
+                        <span class="text-brand-gold text-xs font-bold uppercase mt-3 inline-block">Viac info &raquo;</span>
                     </div>
                 </div>
                 <!-- Service 2 -->
-                <div class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4">
-                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0">
+                <div onclick="openModal('obklady')" class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4 cursor-pointer hover:shadow-xl hover:-translate-y-1 transition duration-300 group">
+                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0 group-hover:bg-brand-dark group-hover:text-brand-gold transition">
                         <i class="fa-solid fa-border-all text-xl"></i>
                     </div>
                     <div>
-                        <h3 class="font-bold text-lg mb-2">Obklady a dlažby</h3>
-                        <p class="text-gray-600">Precízna pokládka obkladov a dlažieb v interiéroch aj exteriéroch.</p>
+                        <h3 class="font-bold text-lg mb-2 group-hover:text-brand-gold transition">Obklady a dlažby</h3>
+                        <p class="text-gray-600 text-sm">Precízna pokládka obkladov a dlažieb v interiéroch aj exteriéroch.</p>
+                        <span class="text-brand-gold text-xs font-bold uppercase mt-3 inline-block">Viac info &raquo;</span>
                     </div>
                 </div>
                 <!-- Service 3 -->
-                <div class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4">
-                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0">
+                <div onclick="openModal('rekonstrukcie')" class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4 cursor-pointer hover:shadow-xl hover:-translate-y-1 transition duration-300 group">
+                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0 group-hover:bg-brand-dark group-hover:text-brand-gold transition">
                         <i class="fa-solid fa-house-chimney-crack text-xl"></i>
                     </div>
                     <div>
-                        <h3 class="font-bold text-lg mb-2">Rekonštrukcie domov a bytov</h3>
-                        <p class="text-gray-600">Od jadra až po finálne úpravy. Modernizácia vášho bývania na kľúč.</p>
+                        <h3 class="font-bold text-lg mb-2 group-hover:text-brand-gold transition">Rekonštrukcie</h3>
+                        <p class="text-gray-600 text-sm">Od jadra až po finálne úpravy. Modernizácia vášho bývania na kľúč.</p>
+                        <span class="text-brand-gold text-xs font-bold uppercase mt-3 inline-block">Viac info &raquo;</span>
                     </div>
                 </div>
                 <!-- Service 4 -->
-                <div class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4">
-                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0">
+                <div onclick="openModal('sadrokartony')" class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4 cursor-pointer hover:shadow-xl hover:-translate-y-1 transition duration-300 group">
+                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0 group-hover:bg-brand-dark group-hover:text-brand-gold transition">
                         <i class="fa-solid fa-layer-group text-xl"></i>
                     </div>
                     <div>
-                        <h3 class="font-bold text-lg mb-2">Sadrokartóny</h3>
-                        <p class="text-gray-600">Znižovanie stropov, priečky a dizajnové prvky zo sadrokartónu.</p>
+                        <h3 class="font-bold text-lg mb-2 group-hover:text-brand-gold transition">Sadrokartóny</h3>
+                        <p class="text-gray-600 text-sm">Znižovanie stropov, priečky a dizajnové prvky zo sadrokartónu.</p>
+                        <span class="text-brand-gold text-xs font-bold uppercase mt-3 inline-block">Viac info &raquo;</span>
                     </div>
                 </div>
                 <!-- Service 5 -->
-                <div class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4">
-                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0">
+                <div onclick="openModal('fasady')" class="bg-brand-light p-6 rounded shadow border-l-4 border-brand-gold flex items-start gap-4 cursor-pointer hover:shadow-xl hover:-translate-y-1 transition duration-300 group lg:col-span-2 xl:col-span-1">
+                    <div class="bg-brand-gold text-brand-dark p-3 rounded-full shrink-0 group-hover:bg-brand-dark group-hover:text-brand-gold transition">
                         <i class="fa-solid fa-temperature-arrow-up text-xl"></i>
                     </div>
                     <div>
-                        <h3 class="font-bold text-lg mb-2">Fasády a zatepľovanie</h3>
-                        <p class="text-gray-600">Zvýšenie energetickej efektívnosti a nový vzhľad pre vašu nehnuteľnosť.</p>
+                        <h3 class="font-bold text-lg mb-2 group-hover:text-brand-gold transition">Fasády a zatepľovanie</h3>
+                        <p class="text-gray-600 text-sm">Zvýšenie energetickej efektívnosti a nový vzhľad pre vašu nehnuteľnosť.</p>
+                        <span class="text-brand-gold text-xs font-bold uppercase mt-3 inline-block">Viac info &raquo;</span>
                     </div>
                 </div>
             </div>
@@ -212,9 +218,163 @@
         </div>
         
         <div class="bg-black py-4 text-center text-sm text-gray-500">
-            &copy; 2026 DH Dalibor Harcula - Profesionálne stavebné práce. Všetky práva vyhradené.
+            &copy; 2026 DHstav - Profesionálne stavebné práce. Všetky práva vyhradené.
         </div>
     </footer>
 
+    <!-- Modal pre detaily služieb -->
+    <div id="serviceModal" class="fixed inset-0 z-50 hidden bg-black bg-opacity-80 flex items-center justify-center p-4 transition-opacity duration-300 opacity-0">
+        <div class="bg-white rounded-lg max-w-5xl w-full max-h-[90vh] overflow-y-auto relative shadow-2xl transform scale-95 transition-transform duration-300" id="modalContainer">
+            <!-- Zatváracie tlačidlo -->
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-500 hover:text-brand-dark bg-white rounded-full w-10 h-10 flex items-center justify-center shadow z-10 transition">
+                <i class="fa-solid fa-xmark text-xl"></i>
+            </button>
+            
+            <div id="modalContent" class="p-0">
+                <!-- Dynamický obsah -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Dáta a Skripty pre Modal -->
+    <script>
+        const serviceDetails = {
+            'murarske': {
+                title: 'Murárske práce',
+                icon: 'fa-trowel-bricks',
+                description: 'Ponúkame komplexné murárske práce pre novostavby aj rekonštrukcie. Naši skúsení majstri si poradia so všetkými druhmi materiálov od klasickej tehly až po pórobetón. Kladieme obrovský dôraz na rovinnosť, presnosť a dodržiavanie správnych technologických postupov, čo je kľúčový základ pre všetky ďalšie nadväzujúce práce.',
+                bullets: ['Murovanie nosných a nenosných stien', 'Šalovanie, betonárske práce a vence', 'Omietky (strojové aj ručné)', 'Vyrovnávanie podláh a betónové potery', 'Murovanie komínov, plotov a oporných múrov'],
+                images: [
+                    'https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=600&auto=format&fit=crop',
+                    'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=600&auto=format&fit=crop',
+                    'https://images.unsplash.com/photo-1621416894569-0f39ed31d247?q=80&w=600&auto=format&fit=crop'
+                ]
+            },
+            'obklady': {
+                title: 'Obklady a dlažby',
+                icon: 'fa-border-all',
+                description: 'Realizujeme profesionálnu pokládku obkladov a dlažieb v interiéroch aj exteriéroch. Pracujeme s keramikou, gresom aj prírodným kameňom rôznych formátov, vrátane moderných veľkoformátových dlažieb. Dokonalé detaily sú pre nás samozrejmosťou.',
+                bullets: ['Kompletné obkladanie kúpeľní a kuchýň', 'Pokládka dlažby na chodby, terasy a schody', 'Odborná príprava podkladu a hydroizolácie', 'Presné rezanie pod uhlom (tzv. jolly hrany bez líšt)', 'Precízne škárovanie a silikónovanie'],
+                images: [
+                    'https://images.unsplash.com/photo-1620626011761-996317b8d101?q=80&w=600&auto=format&fit=crop',
+                    'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=600&auto=format&fit=crop',
+                    'https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop'
+                ]
+            },
+            'rekonstrukcie': {
+                title: 'Rekonštrukcie domov a bytov',
+                icon: 'fa-house-chimney-crack',
+                description: 'Zabezpečujeme kompletné rekonštrukcie na kľúč. Od prvotného búrania a odvozu sutín až po odovzdanie hotového, uprataného diela. Máme bohaté skúsenosti s rozsiahlymi rekonštrukciami starších rodinných domov aj s prerábkami bytových jadier v panelákoch.',
+                bullets: ['Kompletné prerábky bytových jadier a kúpeľní', 'Búracie práce a ekologický odvoz sutín', 'Zmeny dispozície, rezanie a posun priečok', 'Koordinácia s inštalatérmi (voda, kúrenie, elektro)', 'Finálne úpravy povrchov a maľovanie'],
+                images: [
+                    'https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=600&auto=format&fit=crop',
+                    'https://images.unsplash.com/photo-1505691938895-1758d7feb511?q=80&w=600&auto=format&fit=crop',
+                    'https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=600&auto=format&fit=crop'
+                ]
+            },
+            'sadrokartony': {
+                title: 'Sadrokartóny',
+                icon: 'fa-layer-group',
+                description: 'Suchá výstavba je moderný, rýchly a čistý spôsob, ako upraviť váš interiér. Realizujeme všetky druhy sadrokartónových systémov pre zlepšenie akustiky, tepelnej izolácie alebo pre vytvorenie jedinečného a čistého dizajnu.',
+                bullets: ['Montáž znížených stropov s bodovým osvetlením', 'Rýchla stavba deliacich priečok', 'Predsadené steny a zakrývanie inštalácií', 'Svetelné rampy a dizajnové atypické podhľady', 'Dvojnásobné tmelenie a brúsenie do absolútnej hladkosti'],
+                images: [
+                    'https://images.unsplash.com/photo-1622372738946-62e02505feb3?q=80&w=600&auto=format&fit=crop',
+                    'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=600&auto=format&fit=crop',
+                    'https://images.unsplash.com/photo-1600607688969-a5bfcd64bd28?q=80&w=600&auto=format&fit=crop'
+                ]
+            },
+            'fasady': {
+                title: 'Fasády a zatepľovanie',
+                icon: 'fa-temperature-arrow-up',
+                description: 'Kvalitné zateplenie výrazne znižuje náklady na kúrenie, chráni stavbu pred vlhkosťou a predlžuje jej životnosť. Naša firma ponúka kompletné realizácie zateplenia a fasád, ktoré dodajú vášmu domu krásny nový vzhľad.',
+                bullets: ['Zatepľovanie polystyrénom (EPS) aj minerálnou vlnou', 'Odborné sieťkovanie a nanášanie stierky', 'Aplikácia silikónových, silikátových a akrylátových omietok', 'Montáž podhľadov, ríms a soklov', 'Dekoratívne úpravy fasád (imitácie dreva, tehly, kameňa)'],
+                images: [
+                    'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=600&auto=format&fit=crop',
+                    'https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=600&auto=format&fit=crop',
+                    'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=600&auto=format&fit=crop'
+                ]
+            }
+        };
+
+        const modal = document.getElementById('serviceModal');
+        const modalContainer = document.getElementById('modalContainer');
+        const modalContent = document.getElementById('modalContent');
+
+        function openModal(serviceId) {
+            const data = serviceDetails[serviceId];
+            if (!data) return;
+
+            // Vygenerovanie obsahu
+            let bulletsHtml = data.bullets.map(b => `<li class="flex items-start gap-2 mb-2"><i class="fa-solid fa-check text-brand-gold mt-1"></i> <span>${b}</span></li>`).join('');
+            
+            let imagesHtml = data.images.map(img => `
+                <div class="h-48 md:h-64 rounded overflow-hidden shadow-md">
+                    <img src="${img}" alt="${data.title}" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                </div>
+            `).join('');
+
+            modalContent.innerHTML = `
+                <div class="bg-brand-dark text-white p-8 border-b-4 border-brand-gold flex items-center gap-4 rounded-t-lg">
+                    <div class="bg-brand-gold text-brand-dark p-4 rounded-full">
+                        <i class="fa-solid ${data.icon} text-3xl"></i>
+                    </div>
+                    <h2 class="text-3xl md:text-4xl font-bold uppercase">${data.title}</h2>
+                </div>
+                <div class="p-8">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                        <div>
+                            <h3 class="text-xl font-bold mb-4 border-b-2 border-gray-200 pb-2">O službe</h3>
+                            <p class="text-gray-700 leading-relaxed mb-6">${data.description}</p>
+                            <a href="#kontakt" onclick="closeModal()" class="inline-block bg-brand-gold text-brand-dark font-bold py-2 px-6 rounded-full hover:bg-yellow-500 transition shadow">
+                                Mám záujem o cenovú ponuku
+                            </a>
+                        </div>
+                        <div class="bg-brand-light p-6 rounded border-l-4 border-brand-dark shadow-sm">
+                            <h3 class="text-xl font-bold mb-4">Čo všetko robíme:</h3>
+                            <ul class="text-gray-700">
+                                ${bulletsHtml}
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-xl font-bold mb-6 border-b-2 border-gray-200 pb-2">Ukážky prác</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                        ${imagesHtml}
+                    </div>
+                </div>
+            `;
+
+            // Zobrazenie s animáciou
+            modal.classList.remove('hidden');
+            // Malý delay pre CSS transition
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalContainer.classList.remove('scale-95');
+                modalContainer.classList.add('scale-100');
+            }, 10);
+            
+            // Zamedzenie scrollovania pozadia
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            // Skrytie s animáciou
+            modal.classList.add('opacity-0');
+            modalContainer.classList.remove('scale-100');
+            modalContainer.classList.add('scale-95');
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }, 300);
+        }
+
+        // Zatvorenie kliknutím mimo okna
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
 </body>
 </html>
